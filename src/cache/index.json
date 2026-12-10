@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.150.0",
+    "electron": "Unknown",
+    "chromium": "Unknown",
+    "node": "Unknown",
+    "name": "",
+    "created_at": "2026-12-09T05:19:55Z"
+  },
+  {
     "version": "1.149.1",
     "electron": "Unknown",
     "chromium": "Unknown",
